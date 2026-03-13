@@ -76,6 +76,8 @@ int main() {
         }
     }
 
+
+
     fclose(file1);
     fclose(file2);
     fclose(merg);

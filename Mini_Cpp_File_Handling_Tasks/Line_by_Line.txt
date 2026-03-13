@@ -1,0 +1,5 @@
+std::endl in C++ inserts a newline character (\n) into the output
+stream and forces an immediate flush of the output buffer. While
+\n only moves to the next line, std::endl ensures the data is
+physically written to the device (console or file) immediately, which
+can be slower but useful for debugging.

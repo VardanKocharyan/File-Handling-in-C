@@ -1,0 +1,6 @@
+include <iostream>
+Linux
+c++
+aylandak tingy
+jan bales 
+Aram Asatryan 
